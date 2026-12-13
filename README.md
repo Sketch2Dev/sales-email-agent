@@ -14,10 +14,8 @@ The project implements the same task in **two orchestration styles**, so you can
 | `pipeline` | **Your code** runs the writers in parallel, then hands the drafts to a sender agent | Predictable, cheaper, easy to debug |
 | `manager` | **An LLM** (the Sales Manager) decides how to call the writer tools and when to send | Flexible, but less predictable |
 
-<!--
-Add a short demo GIF here once you have recorded one:
+
 ![Demo](docs/demo.gif)
--->
 
 ## How it works
 
